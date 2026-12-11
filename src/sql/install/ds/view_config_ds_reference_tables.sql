@@ -1,4 +1,5 @@
 DELIMITER //
+
 create or replace view view_config_ds_reference_tables as
 
 
